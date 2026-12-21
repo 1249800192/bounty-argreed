@@ -1,0 +1,5 @@
+name: Accept unique prefixes of long option names
+module: src/argreed/parser.py
+base: f0135b5
+steps:
+  - run: python check.py prefix-match

@@ -1,0 +1,5 @@
+name: Options that can be given more than once
+module: src/argreed/parser.py
+base: f0135b5
+steps:
+  - run: python check.py repeat-options

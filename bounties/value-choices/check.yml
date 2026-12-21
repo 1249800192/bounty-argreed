@@ -1,0 +1,5 @@
+name: Restrict an option to a set of choices
+module: src/argreed/parser.py
+base: f0135b5
+steps:
+  - run: python check.py value-choices
